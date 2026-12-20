@@ -1,0 +1,5 @@
+.git
+*.pdf
+**/__pycache__
+*.db*
+tests
